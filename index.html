@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Wordle</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.sh/@google/genai@^0.7.0"
+        }
+      }
+    </script>
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>AI Wordle</h1>
+        </header>
+        <main>
+            <section id="setup-view">
+                <h2>Welcome to AI Wordle! Let's get the board set up.</h2>
+                <p>Please tell me your secret 5-letter word. I'll store it for later but won't look at it yet.</p>
+                <form id="secret-word-form">
+                    <input type="text" id="secret-word-input" maxlength="5" placeholder="YOUR WORD" aria-label="Secret 5-letter word" required pattern="[a-zA-Z]{5}" title="Word must be 5 letters long." autocomplete="off" autocapitalize="characters">
+                    <button type="submit">Set Secret Word</button>
+                </form>
+                <p id="error-message" role="alert"></p>
+            </section>
+            <section id="game-view" class="hidden">
+                <p>Great! Your word is set. Here is our playing board:</p>
+                <p id="game-status" role="status"></p>
+                <div id="game-board"></div>
+                <button id="play-again-button" class="hidden">Play Again?</button>
+            </section>
+        </main>
+    </div>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "AI Wordle",
+  "description": "A Wordle-like game where an AI guesses a secret word provided by the user.",
+  "requestFramePermissions": []
+}
