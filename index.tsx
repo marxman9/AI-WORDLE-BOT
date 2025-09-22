@@ -56,7 +56,7 @@ class WordleGame {
     }
 
     if (!WORD_LIST.includes(word)) {
-        this.showError('Please use a valid English word from the list.');
+        this.showError('Please use a valid English word.');
         return;
     }
 
@@ -98,7 +98,7 @@ class WordleGame {
     this.gameStatus.textContent = 'Okay, I have your word. I will now make my guesses.';
     this.availableWords = [...WORD_LIST];
 
-    let guess = this.availableWords[Math.floor(Math.random() * this.availableWords.length)];
+    let guess = 'crane'; // A common starting word
 
     for (let i = 0; i < this.MAX_GUESSES; i++) {
         this.currentGuessIndex = i;
